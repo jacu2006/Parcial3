@@ -148,7 +148,7 @@ Pasos para configurar y ejecutar los proyectos en un entorno local:
 - **Asignatura:** Herramientas de la Programación Aplicada III (.Net)
 - **Instructora:** Ing. Irina Fong
 - **Institución:** Universidad Tecnológica de Panamá (UTP) — Facultad de Ingeniería de Sistemas Computacionales (FISC)
-- **Fecha de Realización:** 30/11/2026
+- **Fecha de Realización:** 23/11/2026
 
 ## 📚 Referencias
 
